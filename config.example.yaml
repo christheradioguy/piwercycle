@@ -1,0 +1,31 @@
+# GPIO Configuration for Raspberry Pi Relay Control
+
+# GPIO pin number (BCM numbering)
+gpio:
+  relay_pin: 26
+  # Optional reset pin (BCM numbering). Leave unset or null to disable reset.
+  reset_pin: null
+  # Optional third relay pin (BCM numbering). Leave unset or null to disable the extra button.
+  relay3_pin: null
+  # Set to true if relay is active LOW (most common)
+  active_low: true
+
+# Web server configuration
+server:
+  host: 0.0.0.0
+  port: 5000
+  debug: false  # Set to false in production to avoid reloader
+
+# Relay timing (in seconds)
+relay:
+  trigger_duration: 2
+  extended_duration: 30
+
+# Optional reset button timing (in seconds)
+reset:
+  trigger_duration: 1
+
+# Optional third relay button
+relay3:
+  label: Auxiliary relay
+  trigger_duration: 1
